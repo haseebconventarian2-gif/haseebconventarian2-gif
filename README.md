@@ -1,4 +1,4 @@
-# Hi, I'm Haseeb Ahmer 👋
+# Hi, I'm Muhammad Haseeb Ahmer 👋
 
 I'm a Computer Engineering student interested in **Artificial Intelligence, Machine Learning, Databases, Backend Development, OCR, and Sentiment Analysis**.
 
