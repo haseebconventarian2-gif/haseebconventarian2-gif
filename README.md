@@ -151,9 +151,9 @@ A simple backend project for deploying a machine learning model using FastAPI.
 
 ## 📫 Contact Me
 
-- GitHub: [@haseebconventarian](https://github.com/haseebconventarian)
-- LinkedIn: Add your LinkedIn link here
-- Email: Add your professional email here
+- GitHub: [@haseebconventarian](https://github.com/haseebconventarian2-gif)
+- LinkedIn: https://www.linkedin.com/in/muhammad-haseeb-ahmer-99a785317/
+- Email: haseebconventarian@gmail.com
 
 ---
 
